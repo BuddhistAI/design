@@ -11,7 +11,7 @@ One look for every BuddhistAI site: the homepage, the [leaderboard](https://budd
 | File | What it is |
 | --- | --- |
 | `tokens.json` | Colors (light and dark), fonts, sizes, spacing, radius. **The source of truth.** |
-| `css/base.css`, `css/components.css` | Page styles and parts: buttons, chips, cards, Top performance / Best value picks, badges, status labels, tables, maturity ladder, paste-a-repo box, header, footer. |
+| `css/base.css`, `css/components.css` | Page styles and parts: buttons, chips, cards, Best performance / Most efficient picks, badges, status labels, tables, maturity ladder, paste-a-repo box, header, footer. |
 | `buddhistai.css` | Tokens + base + components in one file. Link or copy this. |
 | `tailwind.preset.js` | Tailwind preset (colors, fonts, radius as CSS variables). |
 | `tokens.js` | Tokens as a JS module, for React code and charts. |
@@ -40,7 +40,7 @@ module.exports = { presets: [require('./tailwind.preset.js')], content: ['./src/
 ```tsx
 import './buddhistai.css';            // tokens + parts; dark mode follows the system
 <div className="bg-surface text-ink border border-line rounded-md font-display">…</div>
-<div className="pick top"><span className="lab">Top performance</span>…</div>
+<div className="pick top"><span className="lab">Best performance</span>…</div>
 ```
 
 Without Tailwind, `import { tokens } from './tokens.js'` gives the same values.
@@ -49,7 +49,7 @@ Without Tailwind, `import { tokens } from './tokens.js'` gives the same values.
 
 ## Rules
 
-- Colors mean one thing each. **Lapis** = links, primary action, Top performance. **Saffron** = contribute, Best value, labels above headings. **Green** = measured, new leader, gains. **Red** (`--bad`) = losses and errors only.
+- Colors mean one thing each. **Lapis** = links, primary action, Best performance. **Saffron** = contribute, Most efficient, labels above headings. **Green** = measured, new leader, gains. **Red** (`--bad`) = losses and errors only.
 - Every color pair passes WCAG AA for normal text in light and dark mode. Check with `python3 scripts/check.py` after a change.
 - Respect dark mode: use the variables, never fixed colors. `data-theme="light"` or `"dark"` on `<html>` forces a theme.
 - Tibetan text gets `lang="bo"` (font and size come from the CSS).
