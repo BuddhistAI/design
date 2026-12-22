@@ -26,8 +26,8 @@ A page is a tool, not a novel.
 | Use | Do not use | Meaning |
 | --- | --- | --- |
 | Buddhist tasks | Buddhist texts (as the scope) | The work people do: texts, translation, images, practice, teaching. Texts are one area among others. |
-| Top performance | Best overall, winner, SOTA | The highest score on a task's benchmark, whatever it costs. |
-| Best value | Cheapest, budget pick | The top score among options that cost 20% of the top performance cost or less. |
+| Best performance | Best overall, winner, SOTA | The highest score on a task's benchmark, whatever it costs. |
+| Most efficient | Cheapest, budget pick | The top score among options that cost 20% of the best performance cost or less. |
 | Share → Measure → Release | Share → Measure → Ship | The three steps for a contribution. |
 | Measured | Promoted, certified | Has a score on a benchmark. |
 | Community, not yet measured | Unofficial, unverified | Shared in the prompt library, no score yet. |
@@ -44,7 +44,7 @@ Benchmark maturity has four levels, always in this order and with these names: *
 - WeBuddhist, BDRC and other groups are contributors. Credit them by name in a Contributors or Credits section, never as owner or "maintained by" in a header or footer.
 - Name every author and reviewer. Credit people in `authors` or `contributors`.
 - Respect every tradition and language. Do not rank traditions.
-- When a new skill or model becomes top performance or best value, congratulate the author by name.
+- When a new skill or model becomes the best performance or most efficient pick, congratulate the author by name.
 
 ## Layout of a message
 
