@@ -12,6 +12,15 @@ Many readers speak English as a second or third language. Many use a translation
 - Define a term the first time you use it, then use the same word every time.
 - Dates as `2026-11-17`. Times with a time zone.
 
+## Few words
+
+A page is a tool, not a novel.
+
+- Show what people need to act: a title, a number, a button.
+- Put an explanation behind an (i) button, or in a part that opens.
+- Delete a line that only repeats its heading or its button.
+- Never hide what it costs, who can see or use something, a missing permission, what cannot be undone, or how sure a result is.
+
 ## Our words
 
 | Use | Do not use | Meaning |
